@@ -1,10 +1,10 @@
 Welcome to the books wiki!
 
-RQF001 - El sistema mostrará el catálogo de libros en venta con título, autor, año, idioma, ISBN, precio y un botón de compra.
-
 ***
 
-> 
+RQF001 - El sistema mostrará el catálogo de libros en venta con título, autor, año, idioma, ISBN, precio y un botón de compra.
+
+> HU001 – Iniciar sesión usuario.
 
 RQF002 - El sistema filtrará el catálogo de libros en venta por autor,
 título o ISBN
