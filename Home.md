@@ -4,6 +4,8 @@ RQF001 - El sistema mostrará el catálogo de libros en venta con título, autor
 
 ***
 
+> 
+
 RQF002 - El sistema filtrará el catálogo de libros en venta por autor,
 título o ISBN
 RQF003 - El sistema tendrá un módulo de registro de usuario con
