@@ -34,20 +34,42 @@ RQF002 - El sistema filtrará el catálogo de libros en venta por autor, título
 
 RQF005 El sistema tendrá a disposición del usuario un carrito de compra.
 
+> HU008 - Agregar producto al carrito.
+
+> HU009 - Ver contenido del carrito.
+
+> HU010 - Modificar cantidad de un producto en el carrito.
+
+> HU011 - Eliminar un producto del carrito.
+
 ***
 
 RQF006 El sistema verificará la identidad, el pedido del usuario y opciones de empaquetado.
 
-***
+> HU012 - Verificar identidad del usuario.
 
-RQF007 El sistema podrá modificar la dirección de envío del pedido y agregar mensaje en caso de regalo.
+> HU013 - Verificar pedido del usuario.
+
+> HU014 - Opciones de empaquetado.
 
 ***
 
 RQF008 El sistema podrá modificar la cantidad o eliminar libros del pedido.
 
+> HU015 - Modificar la cantidad de libros del pedido.
+
+> HU016 - Eliminar libros del pedido.
+
+***
+
+RQF007 El sistema podrá modificar la dirección de envío del pedido y agregar mensaje en caso de regalo.
+
+> HU017 - Modificar dirección de envío del pedido.
+
+> HU018 - Agregar mensaje en caso de regalo.
+
 ***
 
 RQF009 El sistema notificará la confirmación del pedido por correo electrónico.
 
-***
+> HU019 - Notificación de confirmación de pedido.
