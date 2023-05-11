@@ -16,4 +16,4 @@ mostrará el mensaje de error pertinente.
 en la base de datos, en caso contrario se mostrará el mensaje de error 
 pertinente.
 
-![](https://imgur.com/a/JkbvzrE)
+![](https://i.imgur.com/a9Lt6lm.png)
