@@ -20,11 +20,15 @@ RQF001 - El sistema mostrará el catálogo de libros en venta con título, autor
 
 > HU004 - Ver catálogo de libros en venta.
 
-> HU005 - Filtrar catálogo por autor.
-
 ***
 
 RQF002 - El sistema filtrará el catálogo de libros en venta por autor, título o ISBN.
+
+> HU005 - Filtrar catálogo por autor.
+
+> HU006 - Filtrar catálogo por título.
+
+> HU007 - Filtrar catálogo por ISBN.
 
 ***
 
