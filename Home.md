@@ -1,4 +1,4 @@
-Welcome to the BOOKS+ wiki!
+Bienvenidos a la wiki de BOOKS+
 
 ***
 
