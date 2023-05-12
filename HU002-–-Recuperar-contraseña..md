@@ -2,12 +2,12 @@ Como usuario, quiero recuperar mi contraseña mediante correo electrónico para 
 
 Criterios de aceptación:
 
-▪ La página de recuperación de contraseña debe tener un campo para ingresar el correo electrónico asociado con la cuenta del usuario.
+* La página de recuperación de contraseña debe tener un campo para ingresar el correo electrónico asociado con la cuenta del usuario.
 
-▪ El sistema debe enviar un correo electrónico al usuario con un enlace para restablecer la contraseña.
+* El sistema debe enviar un correo electrónico al usuario con un enlace para restablecer la contraseña.
 
-▪ La página de restablecimiento de contraseña debe tener campos para ingresar la nueva contraseña y confirmarla.
+* La página de restablecimiento de contraseña debe tener campos para ingresar la nueva contraseña y confirmarla.
 
-▪ La página debe validar que la nueva contraseña tenga al menos 6 caracteres antes de permitir el restablecimiento.
+* La página debe validar que la nueva contraseña tenga al menos 6 caracteres antes de permitir el restablecimiento.
 
-▪ Una vez restablecida, el usuario debe ser redirigido a la página de inicio de sesión.
+* Una vez restablecida, el usuario debe ser redirigido a la página de inicio de sesión.
