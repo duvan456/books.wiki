@@ -10,5 +10,4 @@ Criterios de aceptación:
 
 * La contraseña debe coincidir con la que el nombre de usuario tiene asociada en la base de datos, en caso contrario se mostrará el mensaje de error pertinente.
 
-
 ![](https://i.imgur.com/a9Lt6lm.png)
