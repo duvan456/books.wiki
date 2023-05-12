@@ -4,7 +4,7 @@ Welcome to the BOOKS+ wiki!
 
 RQF003 - El sistema tendrá un módulo de registro de usuario con datos del usuario, método de pago y preferencia de envío.
 
-> HU001 – Iniciar sesión usuario.[HU001](https://github.com/duvan456/books/wiki/HU001-%E2%80%93-Iniciar-sesi%C3%B3n-usuario)
+> [HU001 – Iniciar sesión usuario.](https://github.com/duvan456/books/wiki/HU001-%E2%80%93-Iniciar-sesi%C3%B3n-usuario)
 
 > HU002 – Recuperar contraseña.
 
