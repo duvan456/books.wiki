@@ -6,29 +6,29 @@ RQF003 - El sistema tendrá un módulo de registro de usuario con datos del usua
 
 > [HU001 – Iniciar sesión usuario.](https://github.com/duvan456/books/wiki/HU001-%E2%80%93-Iniciar-sesi%C3%B3n-usuario)
 
-> HU002 – Recuperar contraseña.
+> [HU002 – Recuperar contraseña.](https://github.com/duvan456/books/wiki/HU002-%E2%80%93-Recuperar-contrase%C3%B1a)
 
 ***
 
 RQF004 El sistema tendrá un módulo de inicio de sesión con nombre de usuario distinto al correo electrónico.
 
-> HU003 – Registrar usuario.
+> [HU003 – Registrar usuario.](https://github.com/duvan456/books/wiki/HU003-%E2%80%93-Registrar-usuario)
 
 ***
 
 RQF001 - El sistema mostrará el catálogo de libros en venta con título, autor, año, idioma, ISBN, precio y un botón de compra.
 
-> HU004 - Ver catálogo de libros en venta.
+> [HU004 - Ver catálogo de libros en venta.](https://github.com/duvan456/books/wiki/HU004-%E2%80%93-Ver-cat%C3%A1logo-de-libros-en-venta)
 
 ***
 
 RQF002 - El sistema filtrará el catálogo de libros en venta por autor, título o ISBN.
 
-> HU005 - Filtrar catálogo por autor.
+> [HU005 - Filtrar catálogo por autor.](https://github.com/duvan456/books/wiki/HU005-%E2%80%93-Filtrar-cat%C3%A1logo-por-autor)
 
-> HU006 - Filtrar catálogo por título.
+> [HU006 - Filtrar catálogo por título.](https://github.com/duvan456/books/wiki/HU006-%E2%80%93-Filtrar-cat%C3%A1logo-por-t%C3%ADtulo)
 
-> HU007 - Filtrar catálogo por ISBN.
+> [HU007 - Filtrar catálogo por ISBN.](https://github.com/duvan456/books/wiki/HU007-%E2%80%93-Filtrar-cat%C3%A1logo-por-ISBN)
 
 ***
 
