@@ -5,3 +5,5 @@ Criterios de aceptación:
 * El sistema debe solicitar al usuario que ingrese sus credenciales de inicio de sesión o que proporcione otra forma de autentificación, como un código enviado a su correo electrónico o número de teléfono.
 
 * El sistema debe asegurarse de que las credenciales proporcionadas sean válidas antes de permitir que el usuario realice una compra.
+
+![](https://i.imgur.com/AKVwiaA.png)
