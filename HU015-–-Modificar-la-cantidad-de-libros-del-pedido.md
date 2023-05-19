@@ -7,3 +7,5 @@ Criterios de aceptación:
 * El usuario debe poder aumentar o disminuir la cantidad de libros que ha pedido antes de confirmar el pedido.
 
 * El sistema debe actualizar automáticamente el precio total del pedido al modificar la cantidad de libros.
+
+![](https://i.imgur.com/AKVwiaA.png)
