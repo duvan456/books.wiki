@@ -11,3 +11,5 @@ Criterios de aceptación:
 * El botón de compra debe tener una etiqueta que indique el precio del libro.
 
 * Los usuarios deben poder ordenar la lista por año, autor o precio.
+
+![](https://i.imgur.com/MAl0Jam.png)
