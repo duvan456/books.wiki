@@ -9,3 +9,7 @@ Criterios de aceptación:
 * La lista debe mostrar la cantidad de cada libro que el usuario ha agregado.
 
 * La lista debe mostrar el precio total del carrito.
+
+![](https://i.imgur.com/FSUWEYh.png)
+
+![](https://i.imgur.com/jiBeQ6F.png)
