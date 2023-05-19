@@ -7,3 +7,5 @@ Criterios de aceptación:
 * Al ingresar una búsqueda, la página debe mostrar solo los libros cuyo título coincide con la consulta de búsqueda.
 
 * La búsqueda debe ser insensible a mayúsculas y minúsculas, para que el usuario no tenga que preocuparse por escribir el título exactamente como aparece en el catálogo.
+
+![](https://i.imgur.com/Kr23YRc.png)
