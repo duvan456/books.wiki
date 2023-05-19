@@ -9,3 +9,5 @@ Criterios de aceptación:
 * El correo electrónico de confirmación debe incluir un enlace al sitio web donde el usuario puede ver el estado actual de su pedido.
 
 * Si el usuario no recibe el correo electrónico de confirmación en un tiempo razonable, el sistema debería tener un mecanismo para permitir al usuario informar al servicio al cliente sobre el problema.
+
+![](https://i.imgur.com/9uQ8OHU.png)
