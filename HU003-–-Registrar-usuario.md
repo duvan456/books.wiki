@@ -9,3 +9,9 @@ Criterios de aceptación:
 * La plataforma debe permitirme seleccionar mi preferencia de envío, como una dirección de envío específica o una tienda para recoger el producto.
 
 * La plataforma debe mostrar un mensaje de confirmación después de que se haya registrado correctamente.
+
+![](https://i.imgur.com/rx9bkyY.png)
+
+![](https://i.imgur.com/OOu9Nnh.png)
+
+![](https://i.imgur.com/TEiwqhr.png)
