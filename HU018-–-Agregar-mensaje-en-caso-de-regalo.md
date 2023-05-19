@@ -7,3 +7,5 @@ Criterios de aceptación:
 * El mensaje personalizado debe mostrarse en el recibo o en la nota de entrega.
 
 * El sistema debe asegurarse de que el mensaje cumpla con las políticas de contenido aceptable antes de permitir que el usuario confirme el pedido.
+
+![](https://i.imgur.com/ghbOwxD.png)
