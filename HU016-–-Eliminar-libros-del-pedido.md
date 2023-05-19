@@ -7,3 +7,5 @@ Criterios de aceptación:
 * El usuario debe poder eliminar uno o varios libros del pedido antes de confirmarlo.
 
 * El sistema debe actualizar automáticamente el precio total del pedido al eliminar libros.
+
+![](https://i.imgur.com/AKVwiaA.png)
