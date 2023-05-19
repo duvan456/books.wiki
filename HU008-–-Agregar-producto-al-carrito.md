@@ -7,3 +7,5 @@ Criterios de aceptación:
 * Al hacer clic en el botón, el libro debe agregarse al carrito de compras del usuario.
 
 * El usuario debe poder agregar varios libros al carrito.
+
+![](https://i.imgur.com/jiBeQ6F.png)
